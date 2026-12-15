@@ -10,22 +10,22 @@
 let
   inherit (stdenvNoCC.hostPlatform) system;
   shaMap = {
-    x86_64-linux = "0zj9m0r35asfzw5nbq0f8lqf6x34zrmhzly79nj0xm1016aal3fr";
-    aarch64-linux = "1ay4vmj1438i4v85nsb0p6s9nbz7kqc2harvgbfl3mqpfk90bkz5";
-    x86_64-darwin = "1y9b8vvzlb7q2a0rlrn8ikq0x42j688i55fxc445da4gjkfznb8k";
-    aarch64-darwin = "1y9b8vvzlb7q2a0rlrn8ikq0x42j688i55fxc445da4gjkfznb8k";
+    x86_64-linux = "19qaxwanyx9bg87815fq40f5w52b5l0wvnj37qbz7pg4rrrvig5w";
+    aarch64-linux = "0xm0n50qg3qlr60ss3yis1n1kzld5s5zqi6gjmng9zm4cd05s4s1";
+    x86_64-darwin = "1lvq4l90g9la6qh3dki5ygazsmidlm5zg1ah3jyhzmpdz760sjhl";
+    aarch64-darwin = "1lvq4l90g9la6qh3dki5ygazsmidlm5zg1ah3jyhzmpdz760sjhl";
   };
 
   urlMap = {
-    x86_64-linux = "https://downloads.cloudfleet.ai/cli/1.13.0/cloudfleet_linux_amd64.zip";
-    aarch64-linux = "https://downloads.cloudfleet.ai/cli/1.13.0/cloudfleet_linux_arm64.zip";
-    x86_64-darwin = "https://downloads.cloudfleet.ai/cli/1.13.0/cloudfleet_darwin_all.zip";
-    aarch64-darwin = "https://downloads.cloudfleet.ai/cli/1.13.0/cloudfleet_darwin_all.zip";
+    x86_64-linux = "https://downloads.cloudfleet.ai/cli/1.14.0/cloudfleet_linux_amd64.zip";
+    aarch64-linux = "https://downloads.cloudfleet.ai/cli/1.14.0/cloudfleet_linux_arm64.zip";
+    x86_64-darwin = "https://downloads.cloudfleet.ai/cli/1.14.0/cloudfleet_darwin_all.zip";
+    aarch64-darwin = "https://downloads.cloudfleet.ai/cli/1.14.0/cloudfleet_darwin_all.zip";
   };
 in
 stdenvNoCC.mkDerivation {
   pname = "cloudfleet";
-  version = "1.13.0";
+  version = "1.14.0";
   src = fetchurl {
     url = urlMap.${system};
     sha256 = shaMap.${system};
