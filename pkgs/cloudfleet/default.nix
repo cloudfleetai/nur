@@ -12,8 +12,8 @@ let
   shaMap = {
     x86_64-linux = "09j4pv2a4hv0w707xxfzrsxnv9qiqd3a2p8azavd7ngmhcq70a9i";
     aarch64-linux = "0qmx6gnyz9ap3xjddx1nz7gjjivkvgg2wpmh2i7wbyhkv8ahgkbr";
-    x86_64-darwin = "13jxh2mjj74h5z4py9wy1mac2rkazk1dx8kpw261sbyc46xza4dd";
-    aarch64-darwin = "13jxh2mjj74h5z4py9wy1mac2rkazk1dx8kpw261sbyc46xza4dd";
+    x86_64-darwin = "18a9a0yabrjkxpmdbfw65x34yj068c27bgylm3g61dp931d8gms6";
+    aarch64-darwin = "18a9a0yabrjkxpmdbfw65x34yj068c27bgylm3g61dp931d8gms6";
   };
 
   urlMap = {
